@@ -1,16 +1,16 @@
 class Lazydb < Formula
   desc "A keyboard-first terminal database IDE"
   homepage "https://github.com/yelog/lazydb"
-  version "0.3.6"
+  version "0.3.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yelog/lazydb/releases/download/v0.3.6/lazydb_0.3.6_x86_64-apple-darwin.tar.xz"
-      sha256 "1c9ccaec1bdc6f09e2d7dc3fd60addf083784151e08318c005541886a89f574d"
+      url "https://github.com/yelog/lazydb/releases/download/v0.3.7/lazydb_0.3.7_x86_64-apple-darwin.tar.xz"
+      sha256 "698a642a853b508917543d916e195e827fda9d69235a9fa61d2f3e11665d1bd0"
     else
-      url "https://github.com/yelog/lazydb/releases/download/v0.3.6/lazydb_0.3.6_aarch64-apple-darwin.tar.xz"
-      sha256 "51ec2bd83942b623262956f5a44807d605992054dfb128af45a0e8e94fc621cb"
+      url "https://github.com/yelog/lazydb/releases/download/v0.3.7/lazydb_0.3.7_aarch64-apple-darwin.tar.xz"
+      sha256 "0105a4a5f68bc2ce7b9cdcbda0c53c67c28dc240bf780015f61dfa1bf1b3ff76"
     end
   end
 
